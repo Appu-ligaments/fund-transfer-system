@@ -1,0 +1,4 @@
+-- Test Data Setup
+-- Add any test data initialization here
+-- Example:
+-- INSERT INTO users (id, username, email) VALUES (1, 'testuser', 'test@example.com');
